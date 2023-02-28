@@ -22,8 +22,8 @@ dnl
 dnl Process this file with autoconf to create configure.
 
 AC_PREREQ([2.60])
-AC_INIT([font-misc-ethiopic], [1.0.4],
-        [https://gitlab.freedesktop.org/xorg/font/misc-ethiopic/issues],
+AC_INIT([font-misc-ethiopic], [1.0.5],
+        [https://gitlab.freedesktop.org/xorg/font/misc-ethiopic/-/issues],
         [font-misc-ethiopic])
 AM_INIT_AUTOMAKE([foreign dist-xz])
 
